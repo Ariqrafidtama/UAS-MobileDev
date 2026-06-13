@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- WARNA UMUM UNTUK XML LAYOUT -->
+    <color name="bg_dark">#F5F7FB</color>
+    <color name="bg_dark_soft">#FFFFFF</color>
+    <color name="surface_dark">#FFFFFF</color>
+
+    <color name="modern_bg">#FFFFFF</color>
+    <color name="modern_surface">#FFFFFF</color>
+    <color name="modern_surface_soft">#F1F5F9</color>
+
+    <color name="login_gradient_start">#E0F7FA</color>
+    <color name="login_gradient_center">#F8FAFC</color>
+    <color name="login_gradient_end">#FFFFFF</color>
+
+    <color name="navy">#0F172A</color>
+    <color name="navy_soft">#1E293B</color>
+
+    <color name="emerald">#06B6D4</color>
+    <color name="emerald_soft">#67E8F9</color>
+    <color name="cyan_dark">#0891B2</color>
+
+    <color name="accent_pink">#FF3F68</color>
+    <color name="accent_pink_dark">#E7355D</color>
+    <color name="accent_pink_soft">#FFE6EC</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="text_main">#0F172A</color>
+    <color name="text_second">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+
+    <color name="nav_unselected">#94A3B8</color>
+    <color name="danger">#EF4444</color>
+
+    <color name="border_soft">#E2E8F0</color>
+    <color name="input_bg">#F1F5F9</color>
+
+    <color name="chip_success_bg">#DCFCE7</color>
+    <color name="chip_success_text">#166534</color>
+    <color name="chip_process_bg">#FEF3C7</color>
+    <color name="chip_process_text">#92400E</color>
+
+    <!-- LIGHT MODE UNTUK THEMEHELPER -->
+    <color name="theme_light_bg">#FFFFFF</color>
+    <color name="theme_light_surface">#FFFFFF</color>
+    <color name="theme_light_surface_soft">#F1F5F9</color>
+    <color name="theme_light_text_main">#0F172A</color>
+    <color name="theme_light_text_second">#64748B</color>
+    <color name="theme_light_text_muted">#94A3B8</color>
+    <color name="theme_light_accent">#FF3F68</color>
+    <color name="theme_light_accent_dark">#E7355D</color>
+    <color name="theme_light_border">#E2E8F0</color>
+    <color name="theme_light_input">#F1F5F9</color>
+    <color name="theme_light_nav_unselected">#94A3B8</color>
+
+    <!-- DARK MODE UNTUK THEMEHELPER -->
+    <color name="theme_dark_bg">#020B08</color>
+    <color name="theme_dark_surface">#10281F</color>
+    <color name="theme_dark_surface_soft">#163529</color>
+    <color name="theme_dark_text_main">#F8FAFC</color>
+    <color name="theme_dark_text_second">#A7B3C2</color>
+    <color name="theme_dark_text_muted">#94A3B8</color>
+    <color name="theme_dark_accent">#22C55E</color>
+    <color name="theme_dark_accent_dark">#16A34A</color>
+    <color name="theme_dark_border">#1F3D31</color>
+    <color name="theme_dark_input">#0A1B15</color>
+    <color name="theme_dark_nav_unselected">#64748B</color>
+
+</resources>

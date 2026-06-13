@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "4131047426",
+    "project_id": "laporwarga-5c27a",
+    "storage_bucket": "laporwarga-5c27a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:4131047426:android:3f549992af80a4bf07bf1b",
+        "android_client_info": {
+          "package_name": "com.example.laporwarga2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlDOY4Y9uIRoMIwEw1WYoQJKTdAhQjIcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
